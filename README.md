@@ -1,5 +1,1 @@
-<pre>
-on my-profile via gh
-&gt; i start at sota, then fafo till it's beat
-&gt; currently working on a <a href="https://github.com/aetosdios27/kiban-omega">rust storage engine</a>
-</pre>
+i start at sota, then fafo till it's beat. currently working on a [rust storage engine](https://github.com/aetosdios27/kiban-omega).
