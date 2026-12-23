@@ -1,10 +1,5 @@
-```text
+<pre>
 on my-profile via gh
-> hi, i am aetos
-
-stage           21 / cs undergrad
-role            systems engineer
-langs           rust / go / typescript
-focus           distributed systems / storage / protocols
-building        styx / konto / webnotes
-```
+&gt; i start at sota, then fafo till it's beat
+&gt; currently working on a <a href="https://github.com/aetosdios27/kiban-omega">rust storage engine</a>
+</pre>
